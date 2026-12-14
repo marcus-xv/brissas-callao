@@ -1354,6 +1354,94 @@
       renderCategoryTabs();
       syncUI();
     });
-  </script>
+  </script> <style>
+  #bc-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    background: rgba(0, 0, 0, 0.88);
+    backdrop-filter: blur(4px);
+  }
+  #bc-lightbox.is-open {
+    display: flex;
+  }
+  #bc-lightbox-img {
+    max-width: 95vw;
+    max-height: 85vh;
+    border-radius: 12px;
+    object-fit: contain;
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.5);
+  }
+  #bc-lightbox-close {
+    position: fixed;
+    top: 16px;
+    right: 16px;
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.18);
+    color: #ffffff;
+    font-size: 24px;
+    line-height: 1;
+    cursor: pointer;
+  }
+</style>
+
+<div id="bc-lightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada del plato">
+  <button id="bc-lightbox-close" type="button" aria-label="Cerrar imagen">&times;</button>
+  <img id="bc-lightbox-img" src="" alt="Foto ampliada del plato" />
+</div>
+
+<script>
+  (function () {
+    const lightbox = document.getElementById('bc-lightbox');
+    const lightboxImg = document.getElementById('bc-lightbox-img');
+    const closeBtn = document.getElementById('bc-lightbox-close');
+
+    if (!lightbox || !lightboxImg || !closeBtn) return;
+
+    function openLightbox(src, altText) {
+      if (!src) return;
+      lightboxImg.src = src;
+      lightboxImg.alt = altText || 'Foto ampliada del plato';
+      lightbox.classList.add('is-open');
+    }
+
+    function closeLightbox() {
+      lightbox.classList.remove('is-open');
+      lightboxImg.src = '';
+    }
+
+    document.addEventListener('click', function (event) {
+      const clickedImg = event.target.closest('img');
+      if (!clickedImg) return;
+      if (clickedImg.id === 'bc-lightbox-img') return;
+      if (clickedImg.closest('.modal, .popup, .cart-modal, [data-no-lightbox]')) return;
+
+      event.preventDefault();
+      event.stopPropagation();
+      openLightbox(clickedImg.currentSrc || clickedImg.src, clickedImg.alt);
+    }, true);
+
+    closeBtn.addEventListener('click', closeLightbox);
+
+    lightbox.addEventListener('click', function (event) {
+      if (event.target === lightbox) {
+        closeLightbox();
+      }
+    });
+
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && lightbox.classList.contains('is-open')) {
+        closeLightbox();
+      }
+    });
+  })();
+</script>
 </body>
 </html>
