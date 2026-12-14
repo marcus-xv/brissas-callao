@@ -440,7 +440,15 @@
                 Modalidad de entrega
               </label>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                <button
+                         <button
+            type="button"
+            id="btn-mode-dinein"
+            onclick="setDeliveryMode('dinein')"
+            class="p-3 rounded-xl border-2 text-left"
+          >
+            <span class="block text-xs font-bold">Comer en el local</span>
+            <span class="block text-[10px] opacity-80">Sin costo de tarrina ($0.00)</span>
+          </button>
                   type="button"
                   id="btn-mode-pickup"
                   onclick="setDeliveryMode('pickup')"
@@ -1097,22 +1105,39 @@
      * Calcula resumen de ítems y subtotal
      */
     function getCartSummary() {
-      let totalCount = 0;
-      let subtotal = 0;
-      const items = [];
+  let totalCount = 0;
+  let subtotal = 0;
+  let tarrinasCount = 0;
+  const items = [];
+  const cobraTarrina = state.deliveryMode !== 'dinein';
 
-      for (const [id, qty] of Object.entries(state.cart)) {
-        const product = MENU_ITEMS.find(p => p.id === id);
-        if (product && qty > 0) {
-          const lineTotal = product.price * qty;
-          totalCount += qty;
-          subtotal += lineTotal;
-          items.push({ ...product, qty, lineTotal });
-        }
+  for (const [id, qty] of Object.entries(state.cart)) {
+    const product = MENU_ITEMS.find(p => String(p.id) === String(id));
+    if (product && qty > 0) {
+      const lineTotal = product.price * qty;
+      totalCount += qty;
+      subtotal += lineTotal;
+
+      const textoPlato = `${product.category || ''} ${product.name || ''}`.toLowerCase();
+      const esDobleTarrina =
+        textoPlato.includes('combinado') ||
+        textoPlato.includes('sopa') ||
+        textoPlato.includes('chup') ||
+        textoPlato.includes('parihuela');
+
+      if (cobraTarrina) {
+        tarrinasCount += (esDobleTarrina ? 2 : 1) * qty;
       }
 
-      return { items, totalCount, subtotal };
+      items.push({ ...product, qty, lineTotal });
     }
+  }
+
+  const tarrinasCost = Number((tarrinasCount * 0.25).toFixed(2));
+  const grandTotal = Number((subtotal + tarrinasCost).toFixed(2));
+
+  return { items, totalCount, subtotal, tarrinasCount, tarrinasCost, grandTotal };
+}
 
     /**
      * Sincroniza menú, barra flotante inferior y cajón de resumen
@@ -1225,7 +1250,7 @@
      * Genera el mensaje formateado para WhatsApp
      */
     function buildWhatsAppMessage() {
-      const { items, subtotal } = getCartSummary();
+      const { items, subtotal, tarrinasCount, tarrinasCost, grandTotal } = getCartSummary();
       const name = document.getElementById('customer-name').value.trim();
       const address = document.getElementById('customer-address').value.trim();
       const notes = document.getElementById('order-notes').value.trim();
@@ -1243,19 +1268,31 @@
       });
 
       lines.push(``);
-      lines.push(`*Subtotal de platos:* ${formatCurrency(subtotal)}`);
+      const modoTexto =
+  state.deliveryMode === 'dinein'
+    ? 'Comer en el local'
+    : state.deliveryMode === 'pickup'
+      ? 'Para llevar / Retiro'
+      : 'Delivery';
+
+lines.push(`*Modalidad:* ${modoTexto}`);
+lines.push(
+  state.deliveryMode === 'dinein'
+    ? `*Tarrinas:* Sin costo ($0.00)`
+    : `*Tarrinas (${tarrinasCount} und. × $0.25):* ${formatCurrency(tarrinasCost)}`
+);
+lines.push(`*Total a pagar:* ${formatCurrency(grandTotal)}`); lines.push(`*Subtotal de platos:* ${formatCurrency(subtotal)}`);
 
       if (name) {
         lines.push(`*Cliente:* ${name}`);
       }
 
-      if (state.deliveryMode === 'pickup') {
-        lines.push(`*Modalidad:* Retiro en local (Av. Víctor Hugo y Tres Carabelas)`);
-      } else {
-        lines.push(`*Modalidad:* Envío a domicilio en Ambato 🛵`);
-        lines.push(`*Sector / Dirección:* ${address || 'Por confirmar ubicación'}`);
-        lines.push(`_(Costo de envío a confirmar según zona)_`);
-      }
+     if (state.deliveryMode === 'pickup') {
+  lines.push('*Local:* Av. Víctor Hugo y Tres Carabelas');
+} else if (state.deliveryMode === 'delivery') {
+  lines.push('*Sector / Dirección:* ' + (address || 'Por confirmar ubicación'));
+  lines.push('_(Costo de envío a confirmar según zona)_');
+}
 
       lines.push(`*Método de pago:* ${paymentMethod}`);
 
