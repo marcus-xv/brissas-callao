@@ -1,0 +1,1358 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>BRISSAS CALLAO</title>
+  <meta name="description" content="Menú digital oficial y pedidos por WhatsApp de BRISSAS CALLAO. Av. Víctor Hugo y Tres Carabelas, Ambato, Ecuador." />
+
+  <!-- Tipografías modernas -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            brandBlue: {
+              950: '#091A2A',
+              900: '#0F2942',
+              800: '#1B3B4E',
+              700: '#244D66',
+              100: '#E2EDF3',
+              50: '#F1F6F9',
+            },
+            brandRed: {
+              700: '#B91C1C',
+              600: '#D9232E',
+              500: '#EF4444',
+              100: '#FEE2E2',
+              50: '#FEF2F2',
+            },
+            whatsapp: {
+              500: '#25D366',
+              600: '#1EBE5D',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    @keyframes slideUp {
+      from {
+        transform: translateY(100%);
+        opacity: 0.7;
+      }
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+    .animate-slide-up {
+      animation: slideUp 0.26s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes pulseDot {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.4); opacity: 0.6; }
+    }
+    .status-dot {
+      animation: pulseDot 2s infinite ease-in-out;
+    }
+  </style>
+</head>
+<body class="bg-white text-slate-800 font-sans antialiased selection:bg-brandRed-600/20 selection:text-brandBlue-900 pb-28">
+
+  <!-- Contenedor principal centrado con estética de app móvil moderna -->
+  <div class="max-w-3xl mx-auto min-h-screen bg-white sm:shadow-xl sm:border-x sm:border-slate-200/80">
+
+    <!-- =====================================================================
+         1. ENCABEZADO FIJO (HEADER) EN AZUL MARINO, BLANCO Y ACENTOS ROJOS
+    ====================================================================== -->
+    <header class="sticky top-0 z-30 bg-brandBlue-900 text-white shadow-lg border-b-4 border-brandRed-600">
+      <div class="px-4 pt-3.5 pb-3">
+        <!-- Fila superior: Logo oficial delfín/olas + Nombre BRISSAS CALLAO + Estado y Maps -->
+        <div class="flex items-center justify-between gap-2.5">
+          <div class="flex items-center gap-3 min-w-0">
+            <!-- Contenedor blanco con el emblema oficial de BRISSAS CALLAO en azul marino #1B3B4E -->
+            <div class="w-12 h-12 rounded-2xl bg-white p-1.5 flex items-center justify-center shadow-md border border-slate-200 shrink-0">
+              <svg class="w-full h-full" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logo BRISSAS CALLAO">
+                <!-- Cuerpo principal del delfín saltando en arco -->
+                <path d="M62 12C67 16 70 21 71 25C86 28 97 40 99 54C99.5 57.5 97.5 60 94 59C91 58.2 88.5 56.5 86 55C88.5 58 91.5 60.5 95 62C93 64.5 89.5 65 85 63.5C79.5 61.5 75.5 57.5 71 54C65.5 57.5 59 59 52 57.5C55.5 54 58 50.5 59.5 46.5C52 47.5 45.5 51.5 41.5 58C35 68.5 36.5 82 46 91C57 101 74 103 89 109C72 108 55 104 42 94C27 82.5 22 63 29 45.5C35.5 29.5 50 22 63 21.5C63.5 18 63 15 62 12Z" fill="#1B3B4E"/>
+                <!-- Destello blanco interno del lomo del delfín -->
+                <path d="M51 28C63 26.5 75 30.5 83 39C74 33 62 30.5 51 31.5C47 32 43.5 33.5 40.5 35.5C43 31.5 46.5 28.8 51 28Z" fill="#FFFFFF"/>
+                <!-- Ojo del delfín -->
+                <circle cx="84.5" cy="44" r="2.3" fill="#FFFFFF"/>
+                <!-- Olas dinámicas inferiores entrelazadas -->
+                <path d="M40 53C33 63 33.5 76 41 85.5C48.5 95 62 98 76 99C86 99.8 95 102.5 102 107.5C91 104.5 80 103.5 68 103C52 102 38 95.5 31 82.5C25 71.5 27.5 58.5 40 53Z" fill="#1B3B4E"/>
+                <path d="M48 64C45 72 47 80.5 54 85.5C61 90.5 71 91 80 88.5C87 86.5 94 87.5 100 91C92 89.5 85 90.5 77 93C66 96.5 54 94.5 46.5 87C40 80.5 40 70.5 48 64Z" fill="#1B3B4E"/>
+                <path d="M57 73C56 78.5 59 83.5 65 85C71 86.5 77 83.5 81 79.5C85 75.5 91 74.5 96 76.5C90 76.5 86 78.5 82 82.5C76.5 88 68 89.5 61 86.5C55.5 84 53.5 78 57 73Z" fill="#1B3B4E"/>
+              </svg>
+            </div>
+
+            <div class="min-w-0">
+              <h1 class="font-display font-extrabold text-lg sm:text-xl tracking-wide leading-none text-white truncate">
+                BRISSAS CALLAO
+              </h1>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2 shrink-0">
+            <!-- Estado dinámico calculado con hora real de Ecuador (America/Guayaquil) -->
+            <div id="store-status-badge" class="inline-flex items-center gap-1.5 bg-brandBlue-800 border border-white/15 px-2.5 py-1 rounded-full text-[11px] font-medium text-white">
+              <span id="store-status-dot" class="w-2 h-2 rounded-full bg-white status-dot"></span>
+              <span id="store-status-text">Verificando horario...</span>
+            </div>
+
+            <!-- Botón rápido Google Maps -->
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Av.+Victor+Hugo+y+Tres+Carabelas,+Ambato,+Ecuador"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="Abrir ubicación en Google Maps"
+              aria-label="Ubicación en Google Maps"
+              class="w-9 h-9 rounded-xl bg-brandRed-600 hover:bg-brandRed-700 border border-white/15 flex items-center justify-center text-white shadow-xs transition"
+            >
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Barra de búsqueda instantánea -->
+        <div class="mt-3 relative">
+          <input
+            type="search"
+            id="search-input"
+            placeholder="Buscar plato, ceviche, arroz, bebida..."
+            oninput="handleSearch(this.value)"
+            class="w-full pl-9 pr-9 py-2.5 bg-white border border-white/20 rounded-xl text-xs sm:text-sm text-brandBlue-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-brandRed-600 focus:border-transparent transition"
+          />
+          <svg class="w-4 h-4 text-brandBlue-800 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" />
+          </svg>
+          <button
+            type="button"
+            id="clear-search-btn"
+            onclick="clearSearch()"
+            aria-label="Limpiar búsqueda"
+            class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-brandRed-600 p-1 cursor-pointer"
+          >
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 6 6 18M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Barra horizontal deslizable (Sticky) con las 12 pestañas (Todos + 11 categorías) -->
+      <nav aria-label="Categorías del menú" class="bg-white border-b border-slate-200 px-3 py-2">
+        <div id="category-tabs" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar">
+          <!-- Renderizado dinámico -->
+        </div>
+      </nav>
+    </header>
+
+    <!-- =====================================================================
+         2. CUERPO PRINCIPAL
+    ====================================================================== -->
+    <main class="px-4 pt-4 pb-8 space-y-5 bg-white">
+
+      <!-- TARJETA DESTACADA / RECOMENDADOS DE LA CASA -->
+      <section aria-labelledby="recommended-heading" class="space-y-2.5">
+        <div class="flex items-center justify-between">
+          <h2 id="recommended-heading" class="font-display font-extrabold text-sm uppercase tracking-wider text-brandBlue-900 flex items-center gap-1.5">
+            <span class="text-brandRed-600">★</span> Recomendados de la Casa
+          </h2>
+          <span class="text-[11px] font-medium text-slate-500">Para compartir o disfrutar</span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <!-- Destacado 1: Triple Callao -->
+          <div class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-brandBlue-900 via-brandBlue-800 to-brandBlue-950 text-white p-4 shadow-md border border-brandBlue-700/70 flex flex-col justify-between gap-3">
+            <div class="absolute -right-8 -top-8 w-28 h-28 rounded-full bg-brandRed-600/20 blur-xl pointer-events-none"></div>
+            <div>
+              <span class="inline-block text-[10px] font-bold uppercase tracking-wider bg-brandRed-600 text-white px-2.5 py-0.5 rounded-full shadow-2xs">
+                Más Pedido
+              </span>
+              <h3 class="font-display font-extrabold text-lg text-white mt-2">Triple Callao</h3>
+              <p class="text-xs text-slate-200 mt-1 leading-relaxed">
+                Ceviche de camarón, pescado, concha y dedos de verde crujientes.
+              </p>
+            </div>
+            <div class="flex items-center justify-between pt-2.5 border-t border-white/15">
+              <span class="font-display font-extrabold text-xl text-white">$12,00</span>
+              <button
+                type="button"
+                onclick="addItem('triple-callao')"
+                class="inline-flex items-center gap-1.5 bg-brandRed-600 hover:bg-brandRed-700 active:scale-95 text-white font-display font-bold text-xs px-3.5 py-2 rounded-xl shadow transition cursor-pointer"
+              >
+                <span>+ Agregar</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Destacado 2: Festín del Puerto -->
+          <div class="relative overflow-hidden rounded-2xl bg-white text-brandBlue-900 p-4 shadow-md border-2 border-brandBlue-800 flex flex-col justify-between gap-3">
+            <div>
+              <span class="inline-block text-[10px] font-bold uppercase tracking-wider bg-brandBlue-900 text-white px-2.5 py-0.5 rounded-full">
+                Ronda Callao
+              </span>
+              <h3 class="font-display font-extrabold text-lg text-brandBlue-900 mt-2">Festín del Puerto</h3>
+              <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+                Tiradito, chicharrón de pescado, ceviche de camarón, concha, ceviche peruano y patacones.
+              </p>
+            </div>
+            <div class="flex items-center justify-between pt-2.5 border-t border-slate-200">
+              <span class="font-display font-extrabold text-xl text-brandRed-600">$22,00</span>
+              <button
+                type="button"
+                onclick="addItem('festin-del-puerto')"
+                class="inline-flex items-center gap-1.5 bg-brandRed-600 hover:bg-brandRed-700 active:scale-95 text-white font-display font-bold text-xs px-3.5 py-2 rounded-xl shadow transition cursor-pointer"
+              >
+                <span>+ Agregar</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CABECERA DE CATÁLOGO Y CONTADOR DE RESULTADOS -->
+      <div class="flex items-center justify-between pt-1">
+        <div>
+          <h2 id="active-category-title" class="font-display font-extrabold text-lg text-brandBlue-900">
+            Toda la Carta
+          </h2>
+          <p id="results-subtitle" class="text-xs text-slate-500">
+            71 platos y bebidas disponibles
+          </p>
+        </div>
+
+        <button
+          type="button"
+          onclick="openCheckoutModal()"
+          class="inline-flex items-center gap-1.5 bg-brandBlue-50 hover:bg-brandBlue-100 text-brandBlue-900 border border-brandBlue-800/25 text-xs font-bold px-3.5 py-2 rounded-xl transition cursor-pointer"
+        >
+          <span>🛒 Pedido (<span id="top-cart-badge" class="text-brandRed-600">0</span>)</span>
+        </button>
+      </div>
+
+      <!-- CATÁLOGO DE PLATOS (RENDERIZADO POR CATEGORÍA O RESULTADOS DE BÚSQUEDA) -->
+      <section id="menu-container" aria-label="Carta completa" class="space-y-6">
+        <!-- Se llena dinámicamente con JS -->
+      </section>
+
+      <!-- ESTADO VACÍO CUANDO NO HAY COINCIDENCIAS -->
+      <div id="empty-state" class="hidden text-center py-12 px-5 bg-brandBlue-50/50 rounded-3xl border border-slate-200">
+        <div class="w-12 h-12 rounded-2xl bg-brandBlue-100 text-brandBlue-900 flex items-center justify-center mx-auto mb-3">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" />
+          </svg>
+        </div>
+        <h3 class="font-display font-bold text-base text-brandBlue-900">No encontramos ese plato</h3>
+        <p class="text-xs text-slate-500 mt-1 max-w-xs mx-auto">
+          Prueba buscando con otro término (por ejemplo: ceviche, chaufa, camarón, concha o michelada).
+        </p>
+        <button
+          type="button"
+          onclick="resetFilters()"
+          class="mt-4 inline-flex items-center gap-1.5 bg-brandRed-600 hover:bg-brandRed-700 text-white text-xs font-bold px-4 py-2.5 rounded-xl cursor-pointer"
+        >
+          Ver toda la carta
+        </button>
+      </div>
+
+      <!-- =====================================================================
+           3. PIE DE PÁGINA (FOOTER) EN AZUL MARINO, BLANCO Y ACENTO ROJO
+      ====================================================================== -->
+      <footer class="bg-brandBlue-900 text-slate-200 rounded-3xl p-5 sm:p-6 space-y-4 shadow-md border-t-4 border-brandRed-600 mt-8">
+        <div class="flex items-center justify-between gap-3 pb-4 border-b border-white/15">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-2xl bg-white p-1.5 flex items-center justify-center shrink-0">
+              <svg class="w-full h-full" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M62 12C67 16 70 21 71 25C86 28 97 40 99 54C99.5 57.5 97.5 60 94 59C91 58.2 88.5 56.5 86 55C88.5 58 91.5 60.5 95 62C93 64.5 89.5 65 85 63.5C79.5 61.5 75.5 57.5 71 54C65.5 57.5 59 59 52 57.5C55.5 54 58 50.5 59.5 46.5C52 47.5 45.5 51.5 41.5 58C35 68.5 36.5 82 46 91C57 101 74 103 89 109C72 108 55 104 42 94C27 82.5 22 63 29 45.5C35.5 29.5 50 22 63 21.5C63.5 18 63 15 62 12Z" fill="#1B3B4E"/>
+                <path d="M51 28C63 26.5 75 30.5 83 39C74 33 62 30.5 51 31.5C47 32 43.5 33.5 40.5 35.5C43 31.5 46.5 28.8 51 28Z" fill="#FFFFFF"/>
+                <circle cx="84.5" cy="44" r="2.3" fill="#FFFFFF"/>
+                <path d="M40 53C33 63 33.5 76 41 85.5C48.5 95 62 98 76 99C86 99.8 95 102.5 102 107.5C91 104.5 80 103.5 68 103C52 102 38 95.5 31 82.5C25 71.5 27.5 58.5 40 53Z" fill="#1B3B4E"/>
+                <path d="M48 64C45 72 47 80.5 54 85.5C61 90.5 71 91 80 88.5C87 86.5 94 87.5 100 91C92 89.5 85 90.5 77 93C66 96.5 54 94.5 46.5 87C40 80.5 40 70.5 48 64Z" fill="#1B3B4E"/>
+                <path d="M57 73C56 78.5 59 83.5 65 85C71 86.5 77 83.5 81 79.5C85 75.5 91 74.5 96 76.5C90 76.5 86 78.5 82 82.5C76.5 88 68 89.5 61 86.5C55.5 84 53.5 78 57 73Z" fill="#1B3B4E"/>
+              </svg>
+            </div>
+            <div>
+              <h2 class="font-display font-extrabold text-base text-white tracking-wide">BRISSAS CALLAO</h2>
+              <p class="text-xs text-slate-300">Ambato, Ecuador</p>
+            </div>
+          </div>
+          <a
+            href="https://wa.me/593994233679?text=Hola%20BRISSAS%20CALLAO%2C%20quisiera%20hacer%20una%20consulta."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 bg-brandRed-600 hover:bg-brandRed-700 text-white font-display font-bold text-xs px-3.5 py-2.5 rounded-xl shadow transition shrink-0"
+          >
+            <span>WhatsApp Directo</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+          <div class="space-y-1">
+            <p class="font-display font-bold text-white uppercase tracking-wider text-[11px]">Horarios de Atención</p>
+            <p>Martes a Viernes: <strong class="text-white">9:00 a. m. – 5:00 p. m.</strong></p>
+            <p>Sábados, Domingos y Feriados: <strong class="text-white">9:00 a. m. – 6:00 p. m.</strong></p>
+            <p class="text-slate-400">Lunes: Cerrado</p>
+          </div>
+
+          <div class="space-y-1.5">
+            <p class="font-display font-bold text-white uppercase tracking-wider text-[11px]">Ubicación y Pagos</p>
+            <p>
+              📍 <a href="https://www.google.com/maps/search/?api=1&query=Av.+Victor+Hugo+y+Tres+Carabelas,+Ambato,+Ecuador" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">Av. Víctor Hugo y Tres Carabelas, Ambato</a>
+            </p>
+            <p>💳 Pagos: <strong class="text-white">Efectivo y Transferencia bancaria</strong></p>
+            <p>🛵 Servicio a domicilio en Ambato (tarifa según zona)</p>
+          </div>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <!-- =====================================================================
+       4. BARRA INFERIOR FLOTANTE FIJA (CUANDO HAY PRODUCTOS EN EL CARRITO)
+  ====================================================================== -->
+  <div
+    id="floating-cart-bar"
+    class="fixed bottom-0 inset-x-0 z-40 p-3 pointer-events-none transition-all duration-300 translate-y-full opacity-0"
+  >
+    <div class="max-w-3xl mx-auto pointer-events-auto">
+      <button
+        type="button"
+        onclick="openCheckoutModal()"
+        class="w-full bg-brandBlue-900 hover:bg-brandBlue-800 active:scale-[0.99] text-white rounded-2xl p-3.5 px-4 shadow-2xl border-2 border-white/20 flex items-center justify-between gap-3 transition cursor-pointer"
+      >
+        <div class="flex items-center gap-3">
+          <span
+            id="floating-count-badge"
+            class="w-8 h-8 rounded-xl bg-brandRed-600 text-white font-display font-extrabold text-sm flex items-center justify-center shrink-0 shadow-xs"
+          >
+            0
+          </span>
+          <div class="text-left">
+            <span class="block text-[11px] text-slate-300 leading-tight">Subtotal platos</span>
+            <span id="floating-subtotal" class="font-display font-extrabold text-base sm:text-lg text-white">
+              $0,00
+            </span>
+          </div>
+        </div>
+
+        <div class="inline-flex items-center gap-2 bg-brandRed-600 hover:bg-brandRed-700 text-white font-display font-extrabold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow">
+          <span>Ver pedido y enviar</span>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
+        </div>
+      </button>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       5. MODAL / CAJÓN DESLIZABLE (DRAWER) DE RESUMEN DE PEDIDO
+  ====================================================================== -->
+  <div
+    id="checkout-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="checkout-modal-title"
+    class="fixed inset-0 z-50 hidden"
+  >
+    <div
+      onclick="closeCheckoutModal()"
+      class="fixed inset-0 bg-brandBlue-950/75 backdrop-blur-xs transition-opacity"
+    ></div>
+
+    <div class="fixed inset-x-0 bottom-0 sm:inset-0 sm:flex sm:items-center sm:justify-center sm:p-4 pointer-events-none">
+      <div class="pointer-events-auto w-full sm:max-w-lg bg-white rounded-t-3xl sm:rounded-3xl shadow-2xl border border-slate-200 max-h-[92vh] flex flex-col animate-slide-up overflow-hidden">
+
+        <!-- Cabecera del Drawer -->
+        <div class="px-5 py-4 bg-brandBlue-900 text-white border-b-4 border-brandRed-600 flex items-center justify-between shrink-0">
+          <div>
+            <h3 id="checkout-modal-title" class="font-display font-extrabold text-lg">
+              Tu Pedido · BRISSAS CALLAO
+            </h3>
+            <p class="text-xs text-slate-300">Confirma los detalles para enviarlo por WhatsApp</p>
+          </div>
+          <button
+            type="button"
+            onclick="closeCheckoutModal()"
+            aria-label="Cerrar resumen"
+            class="w-9 h-9 rounded-full bg-white/10 hover:bg-brandRed-600 text-white flex items-center justify-center transition cursor-pointer"
+          >
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M18 6 6 18M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Contenido desplazable del Drawer -->
+        <div class="p-5 overflow-y-auto space-y-5 flex-1 bg-white">
+
+          <!-- Lista de productos en el pedido -->
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-brandBlue-900">Platos seleccionados</span>
+              <button
+                type="button"
+                onclick="clearCart()"
+                class="text-xs text-brandRed-600 hover:underline font-semibold cursor-pointer"
+              >
+                Vaciar pedido
+              </button>
+            </div>
+            <div id="checkout-items-list" class="space-y-2.5">
+              <!-- Items dinámicos -->
+            </div>
+          </div>
+
+          <!-- Formulario de entrega y pago -->
+          <form id="order-form" class="space-y-4 pt-3 border-t border-slate-200" onsubmit="event.preventDefault(); sendOrderToWhatsApp();">
+
+            <!-- Modalidad de entrega -->
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-brandBlue-900 mb-2">
+                Modalidad de entrega
+              </label>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                <button
+                  type="button"
+                  id="btn-mode-pickup"
+                  onclick="setDeliveryMode('pickup')"
+                  class="p-3 rounded-xl border-2 text-left transition cursor-pointer border-brandBlue-900 bg-brandBlue-900 text-white"
+                >
+                  <span class="block text-xs font-bold">🏪 Retiro en local</span>
+                  <span class="block text-[10px] opacity-85 mt-0.5">Av. Víctor Hugo y Tres Carabelas</span>
+                </button>
+                <button
+                  type="button"
+                  id="btn-mode-delivery"
+                  onclick="setDeliveryMode('delivery')"
+                  class="p-3 rounded-xl border-2 text-left transition cursor-pointer border-slate-200 bg-white text-slate-700 hover:border-brandBlue-900/40"
+                >
+                  <span class="block text-xs font-bold">🛵 Envío a domicilio</span>
+                  <span class="block text-[10px] text-slate-500 mt-0.5">Entrega en Ambato</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Campos de Nombre y Dirección -->
+            <div class="space-y-3">
+              <div>
+                <label for="customer-name" class="block text-xs font-semibold text-brandBlue-900 mb-1">
+                  Tu nombre <span class="text-slate-400 font-normal">(opcional)</span>
+                </label>
+                <input
+                  type="text"
+                  id="customer-name"
+                  placeholder="Ej. Carlos Pérez"
+                  oninput="updateMessagePreview()"
+                  class="w-full px-3.5 py-2.5 bg-white border border-slate-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue-800"
+                />
+              </div>
+
+              <div id="delivery-fields" class="hidden space-y-2 bg-brandRed-50 border border-brandRed-100 rounded-2xl p-3.5">
+                <label for="customer-address" class="block text-xs font-semibold text-brandBlue-900">
+                  Sector / Dirección en Ambato
+                </label>
+                <input
+                  type="text"
+                  id="customer-address"
+                  placeholder="Ej. Sector Ficoa, Av. Los Guaytambos y..."
+                  oninput="updateMessagePreview()"
+                  class="w-full px-3.5 py-2.5 bg-white border border-brandRed-100 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-brandRed-600"
+                />
+                <p class="text-[11px] text-brandRed-700 font-medium leading-snug">
+                  ℹ️ El costo de envío varía según la zona en Ambato y se confirma por WhatsApp.
+                </p>
+              </div>
+            </div>
+
+            <!-- Método de pago -->
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-brandBlue-900 mb-2">
+                Método de pago
+              </label>
+              <div class="grid grid-cols-2 gap-2.5">
+                <label class="cursor-pointer">
+                  <input
+                    type="radio"
+                    name="payment_method"
+                    value="Efectivo"
+                    checked
+                    onchange="updateMessagePreview()"
+                    class="peer sr-only"
+                  />
+                  <div class="py-2.5 px-3 rounded-xl border border-slate-300 bg-white text-center text-xs font-bold text-slate-700 peer-checked:border-brandBlue-900 peer-checked:bg-brandBlue-50 peer-checked:text-brandBlue-900 transition">
+                    💵 Efectivo
+                  </div>
+                </label>
+                <label class="cursor-pointer">
+                  <input
+                    type="radio"
+                    name="payment_method"
+                    value="Transferencia bancaria"
+                    onchange="updateMessagePreview()"
+                    class="peer sr-only"
+                  />
+                  <div class="py-2.5 px-3 rounded-xl border border-slate-300 bg-white text-center text-xs font-bold text-slate-700 peer-checked:border-brandBlue-900 peer-checked:bg-brandBlue-50 peer-checked:text-brandBlue-900 transition">
+                    📲 Transferencia bancaria
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <!-- Notas adicionales -->
+            <div>
+              <label for="order-notes" class="block text-xs font-semibold text-brandBlue-900 mb-1">
+                Notas adicionales <span class="text-slate-400 font-normal">(opcional)</span>
+              </label>
+              <input
+                type="text"
+                id="order-notes"
+                placeholder="Ej. Sin cebolla, poco ají, incluir cubiertos..."
+                oninput="updateMessagePreview()"
+                class="w-full px-3.5 py-2.5 bg-white border border-slate-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue-800"
+              />
+            </div>
+
+            <!-- Vista previa del mensaje formateado -->
+            <div class="bg-brandBlue-50 border border-brandBlue-100 rounded-2xl p-3.5 space-y-1.5">
+              <div class="flex items-center justify-between">
+                <span class="text-[10px] font-bold uppercase tracking-wider text-brandBlue-900">
+                  Vista previa del mensaje de WhatsApp
+                </span>
+                <button
+                  type="button"
+                  onclick="copyMessageToClipboard()"
+                  class="text-[11px] font-bold text-brandRed-600 hover:text-brandRed-700 underline cursor-pointer"
+                >
+                  Copiar texto
+                </button>
+              </div>
+              <pre id="whatsapp-preview-text" class="text-xs text-slate-700 whitespace-pre-wrap font-sans leading-relaxed max-h-32 overflow-y-auto"></pre>
+            </div>
+          </form>
+        </div>
+
+        <!-- Pie del Drawer con Subtotal y Botón WhatsApp -->
+        <div class="p-4 sm:px-5 bg-white border-t border-slate-200 space-y-2.5 shrink-0">
+          <div class="flex items-center justify-between">
+            <span class="text-xs sm:text-sm font-semibold text-slate-600">Subtotal de platos</span>
+            <span id="checkout-total-amount" class="font-display font-extrabold text-2xl text-brandBlue-900">
+              $0,00
+            </span>
+          </div>
+
+          <button
+            type="button"
+            onclick="sendOrderToWhatsApp()"
+            class="w-full py-3.5 px-5 rounded-2xl bg-brandRed-600 hover:bg-brandRed-700 active:scale-[0.99] text-white font-display font-extrabold text-sm sm:text-base shadow-lg flex items-center justify-center gap-2 transition cursor-pointer"
+          >
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+              <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+            </svg>
+            <span>Enviar pedido por WhatsApp</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       6. NOTIFICACIÓN TOAST FLOTANTE
+  ====================================================================== -->
+  <div
+    id="toast-notification"
+    class="fixed top-28 left-1/2 -translate-x-1/2 z-50 bg-brandBlue-900 text-white text-xs font-semibold px-4 py-2.5 rounded-full shadow-xl border border-brandRed-600 opacity-0 pointer-events-none transition-all duration-200 -translate-y-2"
+  >
+    Agregado al pedido
+  </div>
+
+  <!-- =====================================================================
+       7. JAVASCRIPT: CATÁLOGO COMPLETO DE 71 PLATOS, ESTADO HORARIO Y LÓGICA
+  ====================================================================== -->
+  <script>
+    /**
+     * CONFIGURACIÓN PRINCIPAL DEL NEGOCIO
+     */
+    const RESTAURANT_CONFIG = {
+      name: 'BRISSAS CALLAO',
+      whatsappNumber: '593994233679', // +593 99 423 3679
+      address: 'Av. Víctor Hugo y Tres Carabelas, Ambato, Ecuador'
+    };
+
+    /**
+     * LAS 11 CATEGORÍAS EXACTAS + PESTAÑA "TODOS"
+     */
+    const CATEGORIES = [
+      'Todos',
+      'Entradas',
+      'Ceviches',
+      'Chicharrones',
+      'Arroces',
+      'Sopas',
+      'Carnes',
+      'Rondas Callao',
+      'Especialidades',
+      'Combinaciones',
+      'Porciones',
+      'Bebidas'
+    ];
+
+    /**
+     * ESTILOS VISUALES POR CATEGORÍA EN PALETA ROJO, BLANCO Y AZUL MARINO
+     */
+    const CATEGORY_STYLES = {
+      'Entradas':       { gradient: 'from-brandBlue-50 to-white', color: '#1B3B4E', label: 'Entrada' },
+      'Ceviches':       { gradient: 'from-brandBlue-100 to-white', color: '#1B3B4E', label: 'Ceviche' },
+      'Chicharrones':   { gradient: 'from-brandRed-50 to-white', color: '#D9232E', label: 'Crocante' },
+      'Arroces':        { gradient: 'from-brandBlue-50 to-white', color: '#0F2942', label: 'Al Wok' },
+      'Sopas':          { gradient: 'from-brandRed-50 to-white', color: '#D9232E', label: 'Caliente' },
+      'Carnes':         { gradient: 'from-brandRed-50 to-white', color: '#B91C1C', label: 'Criollo' },
+      'Rondas Callao':  { gradient: 'from-brandBlue-100 to-brandRed-50', color: '#0F2942', label: 'Para Compartir' },
+      'Especialidades': { gradient: 'from-brandBlue-50 to-white', color: '#1B3B4E', label: 'De la Casa' },
+      'Combinaciones':  { gradient: 'from-brandBlue-100 to-white', color: '#0F2942', label: 'Combinado' },
+      'Porciones':      { gradient: 'from-slate-100 to-white', color: '#1B3B4E', label: 'Guarnición' },
+      'Bebidas':        { gradient: 'from-brandBlue-50 to-white', color: '#1B3B4E', label: 'Bebida' }
+    };
+
+    /**
+     * CATÁLOGO EXACTO DE 71 PLATOS Y BEBIDAS
+     */
+    const MENU_ITEMS = [
+      // --- ENTRADAS (1 - 4) ---
+      { id: 'patacones-acevichados', name: 'Patacones Acevichados', category: 'Entradas', price: 5.50, description: 'Canastas de verde rellenas de ceviche peruano.', img: '' },
+      { id: 'yucas-fritas-tartara', name: 'Yucas Fritas con Tártara', category: 'Entradas', price: 2.00, description: 'Yucas rebozadas acompañadas de salsa tártara cremosa.', img: '' },
+      { id: 'papa-a-la-huancaina', name: 'Papa a la Huancaína', category: 'Entradas', price: 3.00, description: 'Papa cocinada bañada en crema de ají amarillo.', img: '' },
+      { id: 'patacones-con-tartara', name: 'Patacones con Tártara', category: 'Entradas', price: 2.00, description: 'Porción de patacones crujientes con salsa tártara.', img: '' },
+
+      // --- CEVICHES (5 - 16) ---
+      { id: 'cevichito-peruano', name: 'Cevichito Peruano', category: 'Ceviches', price: 5.00, description: 'Calamar, pulpo, pescado y leche de tigre.', img: '' },
+      { id: 'ceviche-de-pescado', name: 'Ceviche de Pescado', category: 'Ceviches', price: 8.00, description: 'Fresco ceviche clásico de pescado.', img: '' },
+      { id: 'ceviche-de-camaron', name: 'Ceviche de Camarón', category: 'Ceviches', price: 8.50, description: 'Ceviche tradicional de camarón.', img: '' },
+      { id: 'leche-de-tigre', name: 'Leche de Tigre', category: 'Ceviches', price: 6.50, description: 'Ceviche de calamar, pulpo, pescado, leche de tigre, 1 camarón reventado, 1 concha fresca y porción de patacones.', img: '' },
+      { id: 'leche-de-tigre-chicharron', name: 'Leche de Tigre con Chicharrón', category: 'Ceviches', price: 7.50, description: 'Ceviche de calamar, pulpo, pescado, leche de tigre, 1 camarón reventado, 1 concha fresca, chicharrón de pescado y calamar.', img: '' },
+      { id: 'ceviche-mixto', name: 'Ceviche Mixto', category: 'Ceviches', price: 9.50, description: 'Calamar, pulpo, pescado, camarón y concha.', img: '' },
+      { id: 'ceviche-mixto-concha-camaron', name: 'Ceviche Mixto de Concha y Camarón', category: 'Ceviches', price: 10.00, description: 'Combinación fresca de concha y camarón.', img: '' },
+      { id: 'ceviche-conchas-negras', name: 'Ceviche de Conchas Negras', category: 'Ceviches', price: 9.50, description: 'Auténtico ceviche de conchas negras.', img: '' },
+      { id: 'ceviche-nazca', name: 'Ceviche Nazca', category: 'Ceviches', price: 13.00, description: 'Calamar, pulpo, pescado, camarón, almeja, mejillones, concha, concha de abanico y cangrejo.', img: '' },
+      { id: 'triple-callao', name: 'Triple Callao', category: 'Ceviches', price: 12.00, description: 'Ceviche de camarón, pescado, concha y dedos de verde.', img: '' },
+      { id: 'cevicharron', name: 'Cevicharrón', category: 'Ceviches', price: 12.00, description: 'Chicharrón de calamar, pescado, camarón y ceviche de pescado.', img: '' },
+      { id: 'mar-tricolor', name: 'Mar Tricolor', category: 'Ceviches', price: 12.00, description: 'Tiradito de pescado, leche de tigre, ceviche rocoto y conchas de abanico.', img: '' },
+
+      // --- CHICHARRONES (17 - 20) ---
+      { id: 'chicharron-de-pescado', name: 'Chicharrón de Pescado', category: 'Chicharrones', price: 8.00, description: 'Acompañado de porción de arroz y ensalada.', img: '' },
+      { id: 'chicharron-de-camaron', name: 'Chicharrón de Camarón', category: 'Chicharrones', price: 8.50, description: 'Acompañado de porción de arroz y ensalada.', img: '' },
+      { id: 'chicharron-mixto', name: 'Chicharrón Mixto', category: 'Chicharrones', price: 9.50, description: 'Calamar, pescado, camarón, concha, porción de arroz y ensalada.', img: '' },
+      { id: 'jalea-de-mariscos', name: 'Jalea de Mariscos', category: 'Chicharrones', price: 12.50, description: 'Chicharrón de calamar, pescado, camarón, concha, almeja, mejillones, cangrejo, yucas y sarsa criolla.', img: '' },
+
+      // --- ARROCES (21 - 26) ---
+      { id: 'arroz-con-mariscos', name: 'Arroz con Mariscos', category: 'Arroces', price: 9.00, description: 'Clásico arroz salteado con variedad de mariscos.', img: '' },
+      { id: 'arroz-con-camaron', name: 'Arroz con Camarón', category: 'Arroces', price: 8.50, description: 'Arroz sazonado con camarones frescos.', img: '' },
+      { id: 'arroz-con-conchas-negras', name: 'Arroz con Conchas Negras', category: 'Arroces', price: 8.50, description: 'Arroz preparado con conchas negras.', img: '' },
+      { id: 'chaufa-de-camaron', name: 'Chaufa de Camarón', category: 'Arroces', price: 8.50, description: 'Arroz chaufa al wok con camarones.', img: '' },
+      { id: 'chaufa-de-mariscos', name: 'Chaufa de Mariscos', category: 'Arroces', price: 9.00, description: 'Arroz chaufa al wok con mariscos seleccionados.', img: '' },
+      { id: 'arroz-con-mariscos-especial', name: 'Arroz con Mariscos Especial', category: 'Arroces', price: 12.00, description: 'Porción especial cargada de mariscos.', img: '' },
+
+      // --- SOPAS (27 - 30) ---
+      { id: 'parihuela', name: 'Parihuela', category: 'Sopas', price: 11.00, description: 'Concentrado marino tradicional con mariscos.', img: '' },
+      { id: 'parihuela-afrodisiaca', name: 'Parihuela Afrodisíaca', category: 'Sopas', price: 16.00, description: 'Parihuela especial reforzada con selección completa de mariscos.', img: '' },
+      { id: 'sudado-mixto', name: 'Sudado Mixto', category: 'Sopas', price: 9.50, description: 'Sudado tradicional con variedad de mariscos y pescado.', img: '' },
+      { id: 'sudado-de-pescado', name: 'Sudado de Pescado', category: 'Sopas', price: 9.00, description: 'Filete de pescado cocinado en su jugo y especias.', img: '' },
+
+      // --- CARNES (31 - 34) ---
+      { id: 'lomo-salteado', name: 'Lomo Salteado', category: 'Carnes', price: 6.75, description: 'Jugoso lomo salteado al wok acompañado de arroz y papas fritas.', img: '' },
+      { id: 'chaufa-de-chancho', name: 'Chaufa de Chancho', category: 'Carnes', price: 6.75, description: 'Arroz chaufa salteado con chancho.', img: '' },
+      { id: 'chaufa-de-pollo', name: 'Chaufa de Pollo', category: 'Carnes', price: 6.75, description: 'Arroz chaufa salteado con pollo.', img: '' },
+      { id: 'aji-de-gallina', name: 'Ají de Gallina', category: 'Carnes', price: 7.25, description: 'Cremoso ají de gallina tradicional.', img: '' },
+
+      // --- RONDAS CALLAO (35 - 39) ---
+      { id: 'festin-del-puerto', name: 'Festín del Puerto', category: 'Rondas Callao', price: 22.00, description: 'Tiradito, chicharrón de pescado, ceviche de camarón, concha, ceviche peruano y patacones.', img: '' },
+      { id: 'fuego-y-marea', name: 'Fuego y Marea', category: 'Rondas Callao', price: 22.00, description: 'Cangrejo al ajillo, arroz con mariscos, ceviche peruano, conchas asadas, pinchos de camarón y patacones.', img: '' },
+      { id: 'cuarteto-dorado', name: 'Cuarteto Dorado', category: 'Rondas Callao', price: 22.00, description: 'Arroz con camarón, chaufa de camarón, ceviche de camarón, camarón al ajillo y chicharrón de camarón.', img: '' },
+      { id: 'ronda-afrodisiaca', name: 'Ronda Afrodisíaca', category: 'Rondas Callao', price: 22.00, description: 'Arroz con concha, cangrejo a lo macho, ceviche de pescado, ceviche de conchas, chicharrón de pescado y patacones.', img: '' },
+      { id: 'manglar', name: 'Manglar', category: 'Rondas Callao', price: 22.00, description: 'Cangrejo salteado, cangrejo a lo macho, cangrejo apanado, cangrejo acevichado, tiradito de pescado y patacones.', img: '' },
+
+      // --- ESPECIALIDADES (40 - 49) ---
+      { id: 'tallarin-callao', name: 'Tallarín Callao', category: 'Especialidades', price: 9.25, description: 'Tallarín salteado con camarón y verduras.', img: '' },
+      { id: 'pescado-gold', name: 'Pescado Gold', category: 'Especialidades', price: 11.50, description: 'Pescado frito bañado en salsa de camarón.', img: '' },
+      { id: 'pescado-frito-al-ajillo', name: 'Pescado Frito al Ajillo', category: 'Especialidades', price: 9.25, description: 'Pescado entero o filete frito en salsa al ajillo.', img: '' },
+      { id: 'cangrejo-al-ajillo', name: 'Cangrejo al Ajillo', category: 'Especialidades', price: 8.25, description: 'Cangrejo preparado en salsa al ajillo.', img: '' },
+      { id: 'tortilla-de-camaron', name: 'Tortilla de Camarón', category: 'Especialidades', price: 6.00, description: 'Tortilla dorada rellena de camarón.', img: '' },
+      { id: 'filete-pescado-al-ajillo', name: 'Filete de Pescado al Ajillo', category: 'Especialidades', price: 7.50, description: 'Filete tierno de pescado al ajillo.', img: '' },
+      { id: 'camaron-al-ajillo', name: 'Camarón al Ajillo', category: 'Especialidades', price: 8.75, description: 'Camarones salteados en salsa al ajillo.', img: '' },
+      { id: 'conchas-asadas', name: 'Conchas Asadas', category: 'Especialidades', price: 10.00, description: 'Porción de conchas asadas a la parrilla.', img: '' },
+      { id: 'cangrejos-salteados', name: 'Cangrejos Salteados', category: 'Especialidades', price: 9.50, description: 'Cangrejos salteados al estilo de la casa.', img: '' },
+      { id: 'mar-y-sarten', name: 'Mar y Sartén', category: 'Especialidades', price: 17.00, description: 'Langostinos salteados, conchas asadas, cangrejo salteado, patacones y ensalada.', img: '' },
+
+      // --- COMBINACIONES (50 - 54) ---
+      { id: 'combinado-1', name: 'Combinado 1', category: 'Combinaciones', price: 9.00, description: 'Chaufa o arroz con mariscos + ceviche peruano.', img: '' },
+      { id: 'combinado-2', name: 'Combinado 2', category: 'Combinaciones', price: 10.50, description: 'Arroz con mariscos + cevichito peruano + chicharrón de calamar y pescado.', img: '' },
+      { id: 'combinado-3', name: 'Combinado 3', category: 'Combinaciones', price: 12.50, description: 'Chaufa o arroz con camarón + ceviche de camarón + chicharrón de camarón.', img: '' },
+      { id: 'combinado-4', name: 'Combinado 4', category: 'Combinaciones', price: 12.50, description: 'Arroz con concha + ceviche de concha + chicharrón de conchas.', img: '' },
+      { id: 'combinado-5', name: 'Combinado 5', category: 'Combinaciones', price: 12.50, description: 'Arroz con mariscos + ceviche de pescado + chicharrón de pescado.', img: '' },
+
+      // --- PORCIONES (55 - 59) ---
+      { id: 'porcion-arroz', name: 'Porción de Arroz', category: 'Porciones', price: 1.00, description: '', img: '' },
+      { id: 'porcion-yuca', name: 'Porción de Yuca', category: 'Porciones', price: 1.50, description: '', img: '' },
+      { id: 'porcion-tostado', name: 'Porción de Tostado', category: 'Porciones', price: 1.00, description: '', img: '' },
+      { id: 'porcion-papas-fritas', name: 'Porción de Papas Fritas', category: 'Porciones', price: 1.50, description: '', img: '' },
+      { id: 'porcion-patacones', name: 'Porción de Patacones', category: 'Porciones', price: 1.50, description: '', img: '' },
+
+      // --- BEBIDAS (60 - 71) ---
+      { id: 'cusquena-650ml', name: 'Cusqueña 650 ml', category: 'Bebidas', price: 5.00, description: '', img: '' },
+      { id: 'cristal', name: 'Cristal', category: 'Bebidas', price: 5.00, description: '', img: '' },
+      { id: 'pilsen-650ml', name: 'Pilsen 650 ml', category: 'Bebidas', price: 5.00, description: '', img: '' },
+      { id: 'cerveza-en-lata', name: 'Cerveza en Lata', category: 'Bebidas', price: 3.50, description: '', img: '' },
+      { id: 'gaseosa-personal', name: 'Gaseosa Personal', category: 'Bebidas', price: 0.75, description: '', img: '' },
+      { id: 'gaseosa-1-35l', name: 'Gaseosa 1.35 L', category: 'Bebidas', price: 2.00, description: '', img: '' },
+      { id: 'agua', name: 'Agua', category: 'Bebidas', price: 0.75, description: '', img: '' },
+      { id: 'jarra-jugo-frutas', name: 'Jarra de Jugo de Frutas', category: 'Bebidas', price: 3.50, description: '', img: '' },
+      { id: 'chicha-morada-vaso', name: 'Chicha Morada (Vaso)', category: 'Bebidas', price: 2.00, description: '', img: '' },
+      { id: 'chicha-morada-jarra', name: 'Chicha Morada (Jarra)', category: 'Bebidas', price: 4.00, description: '', img: '' },
+      { id: 'michelada-callao', name: 'Michelada Callao', category: 'Bebidas', price: 5.00, description: '', img: '' },
+      { id: 'michelada-callao-2x1', name: 'Michelada Callao 2x1', category: 'Bebidas', price: 6.00, description: '', img: '' }
+    ];
+
+    // Estado de la aplicación
+    const state = {
+      selectedCategory: 'Todos',
+      searchQuery: '',
+      cart: {},
+      deliveryMode: 'pickup' // 'pickup' | 'delivery'
+    };
+
+    /**
+     * Formatea moneda con coma decimal (ej. $12,50)
+     */
+    function formatCurrency(value) {
+      return '$' + value.toFixed(2).replace('.', ',');
+    }
+
+    /**
+     * Calcula el estado dinámico del restaurante en hora oficial de Ecuador (America/Guayaquil)
+     */
+    function updateStoreStatus() {
+      const badgeEl = document.getElementById('store-status-badge');
+      const dotEl = document.getElementById('store-status-dot');
+      const textEl = document.getElementById('store-status-text');
+
+      try {
+        const now = new Date();
+        const ecuadorTimeStr = now.toLocaleString('en-US', { timeZone: 'America/Guayaquil' });
+        const ecDate = new Date(ecuadorTimeStr);
+        const day = ecDate.getDay();
+        const minutesNow = ecDate.getHours() * 60 + ecDate.getMinutes();
+
+        let isOpen = false;
+        let label = '';
+
+        if (day === 1) {
+          isOpen = false;
+          label = 'Lunes cerrado · Consultar';
+        } else if (day >= 2 && day <= 5) {
+          isOpen = minutesNow >= 540 && minutesNow < 1020;
+          label = isOpen ? 'Abierto · Hasta 5:00 p. m.' : 'Cerrado · Abre Mar 9:00 a. m.';
+        } else {
+          isOpen = minutesNow >= 540 && minutesNow < 1080;
+          label = isOpen ? 'Abierto · Hasta 6:00 p. m.' : 'Cerrado · Abre 9:00 a. m.';
+        }
+
+        textEl.textContent = label;
+
+        if (isOpen) {
+          badgeEl.className = 'inline-flex items-center gap-1.5 bg-white text-brandBlue-900 border border-white px-2.5 py-1 rounded-full text-[11px] font-bold shadow-2xs';
+          dotEl.className = 'w-2 h-2 rounded-full bg-brandBlue-800 status-dot';
+        } else {
+          badgeEl.className = 'inline-flex items-center gap-1.5 bg-brandRed-600/20 border border-brandRed-500/40 px-2.5 py-1 rounded-full text-[11px] font-semibold text-white';
+          dotEl.className = 'w-2 h-2 rounded-full bg-brandRed-500';
+        }
+      } catch (e) {
+        textEl.textContent = 'Mar-Vie 9-17h · Sáb-Dom 9-18h';
+      }
+    }
+
+    /**
+     * Devuelve un ícono vectorial marino minimalista por categoría cuando `item.img` está vacío
+     */
+    function getCategoryIconSVG(category, color) {
+      if (category === 'Bebidas') {
+        return `<svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="${color}" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M8 22h8M12 15v7M6 3h12l-1.5 9a4.5 4.5 0 0 1-9 0L6 3Z"/>
+        </svg>`;
+      }
+      if (category === 'Sopas') {
+        return `<svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="${color}" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 11h16a1 1 0 0 1 1 1v.5a7.5 7.5 0 0 1-15 0V12a1 1 0 0 1 1-1Z"/>
+          <path d="M8 7c0-1 1-1.5 1-2.5M12 7c0-1 1-1.5 1-2.5M16 7c0-1 1-1.5 1-2.5"/>
+        </svg>`;
+      }
+      if (category === 'Rondas Callao' || category === 'Combinaciones') {
+        return `<svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="${color}" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/>
+          <path d="M12 3v4M12 17v4M3 12h4M17 12h4"/>
+        </svg>`;
+      }
+      if (category === 'Carnes' || category === 'Arroces' || category === 'Especialidades') {
+        return `<svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="${color}" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 13h14a5 5 0 0 1-10 0H3Z"/><path d="M17 13l4-2"/>
+          <path d="M8 8c0-1 1-1.5 1-2.5M12 8c0-1 1-1.5 1-2.5"/>
+        </svg>`;
+      }
+      // Ceviches, Entradas, Chicharrones, Porciones
+      return `<svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="${color}" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 12h18c0 5-4 8-9 8s-9-3-9-8Z"/>
+        <path d="M7 12c1.5-2.5 3.5-3.5 5-3.5s3.5 1 5 3.5"/>
+        <circle cx="18" cy="8" r="2.2"/>
+      </svg>`;
+    }
+
+    /**
+     * Renderiza la barra horizontal deslizable de categorías
+     */
+    function renderCategoryTabs() {
+      const tabsContainer = document.getElementById('category-tabs');
+      tabsContainer.innerHTML = CATEGORIES.map(cat => {
+        const active = state.selectedCategory === cat;
+        return `
+          <button
+            type="button"
+            onclick="selectCategory('${cat}')"
+            class="px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap transition cursor-pointer ${
+              active
+                ? 'bg-brandBlue-900 text-white shadow-xs ring-2 ring-brandRed-600/30'
+                : 'bg-brandBlue-50 text-brandBlue-900 hover:bg-brandBlue-100'
+            }"
+          >
+            ${cat}
+          </button>
+        `;
+      }).join('');
+    }
+
+    /**
+     * Genera el HTML de una tarjeta de plato individual
+     */
+    function createDishCardHTML(item) {
+      const qty = state.cart[item.id] || 0;
+      const style = CATEGORY_STYLES[item.category] || CATEGORY_STYLES['Ceviches'];
+
+      const mediaBlock = item.img
+        ? `<img
+            src="${item.img}"
+            alt="${item.name}"
+            loading="lazy"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            class="w-20 h-20 sm:w-22 sm:h-22 rounded-2xl object-cover shrink-0 border border-slate-200"
+          />
+          <div style="display:none" class="w-20 h-20 sm:w-22 sm:h-22 rounded-2xl bg-gradient-to-br ${style.gradient} flex flex-col items-center justify-center shrink-0 border border-brandBlue-800/15">
+            ${getCategoryIconSVG(item.category, style.color)}
+          </div>`
+        : `<div class="w-20 h-20 sm:w-22 sm:h-22 rounded-2xl bg-gradient-to-br ${style.gradient} flex flex-col items-center justify-center shrink-0 border border-brandBlue-800/15 p-1.5 text-center">
+            ${getCategoryIconSVG(item.category, style.color)}
+            <span class="text-[9px] font-bold uppercase tracking-tight mt-1" style="color:${style.color}">
+              ${style.label}
+            </span>
+          </div>`;
+
+      const controlsHTML =
+        qty === 0
+          ? `<button
+              type="button"
+              onclick="addItem('${item.id}')"
+              class="inline-flex items-center gap-1 bg-brandRed-600 hover:bg-brandRed-700 active:scale-95 text-white text-xs font-display font-bold px-3.5 py-2 rounded-xl shadow-2xs transition cursor-pointer"
+            >
+              <span class="text-white text-sm leading-none">+</span>
+              <span>Agregar</span>
+            </button>`
+          : `<div class="inline-flex items-center gap-1.5 bg-brandBlue-50 border border-brandBlue-800/20 rounded-xl p-1">
+              <button
+                type="button"
+                onclick="removeItem('${item.id}')"
+                aria-label="Restar una unidad de ${item.name}"
+                class="w-7 h-7 rounded-lg bg-white hover:bg-brandRed-50 text-brandBlue-900 hover:text-brandRed-600 font-extrabold text-sm flex items-center justify-center shadow-2xs transition cursor-pointer"
+              >
+                −
+              </button>
+              <span class="w-6 text-center font-display font-extrabold text-xs text-brandBlue-900">
+                ${qty}
+              </span>
+              <button
+                type="button"
+                onclick="addItem('${item.id}')"
+                aria-label="Sumar una unidad de ${item.name}"
+                class="w-7 h-7 rounded-lg bg-brandRed-600 hover:bg-brandRed-700 text-white font-extrabold text-sm flex items-center justify-center shadow-2xs transition cursor-pointer"
+              >
+                +
+              </button>
+            </div>`;
+
+      return `
+        <article class="bg-white rounded-2xl border border-slate-200 hover:border-brandBlue-800/40 p-3.5 shadow-2xs hover:shadow-md transition flex items-center justify-between gap-3.5">
+          <div class="flex items-start gap-3 min-w-0 flex-1">
+            ${mediaBlock}
+            <div class="min-w-0 flex-1">
+              <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brandBlue-800 bg-brandBlue-50 px-2 py-0.5 rounded-md">
+                ${item.category}
+              </span>
+              <h3 class="font-display font-bold text-sm sm:text-base text-brandBlue-900 mt-1 leading-snug">
+                ${item.name}
+              </h3>
+              ${
+                item.description
+                  ? `<p class="text-xs text-slate-600 mt-1 leading-relaxed">${item.description}</p>`
+                  : ''
+              }
+              <div class="mt-2.5 flex items-center justify-between gap-2">
+                <span class="font-display font-extrabold text-base sm:text-lg text-brandRed-600">
+                  ${formatCurrency(item.price)}
+                </span>
+                ${controlsHTML}
+              </div>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    /**
+     * Renderiza el menú agrupado por categorías (en "Todos") o filtrado
+     */
+    function renderMenu() {
+      const container = document.getElementById('menu-container');
+      const emptyState = document.getElementById('empty-state');
+      const titleEl = document.getElementById('active-category-title');
+      const subtitleEl = document.getElementById('results-subtitle');
+      const query = state.searchQuery.trim().toLowerCase();
+
+      const filtered = MENU_ITEMS.filter(item => {
+        const matchesCat = state.selectedCategory === 'Todos' || item.category === state.selectedCategory;
+        const matchesQuery =
+          !query ||
+          item.name.toLowerCase().includes(query) ||
+          item.description.toLowerCase().includes(query) ||
+          item.category.toLowerCase().includes(query);
+        return matchesCat && matchesQuery;
+      });
+
+      if (filtered.length === 0) {
+        container.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        titleEl.textContent = 'Sin resultados';
+        subtitleEl.textContent = '0 platos encontrados';
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+      titleEl.textContent = query
+        ? `Resultados para "${state.searchQuery.trim()}"`
+        : state.selectedCategory === 'Todos'
+        ? 'Carta Completa'
+        : state.selectedCategory;
+      subtitleEl.textContent = `${filtered.length} ${filtered.length === 1 ? 'opción disponible' : 'opciones disponibles'}`;
+
+      // Si está en "Todos" y sin búsqueda, agrupamos por cada una de las 11 categorías para navegación ordenada
+      if (state.selectedCategory === 'Todos' && !query) {
+        const realCategories = CATEGORIES.filter(c => c !== 'Todos');
+        container.innerHTML = realCategories
+          .map(cat => {
+            const itemsInCat = filtered.filter(i => i.category === cat);
+            if (itemsInCat.length === 0) return '';
+            return `
+              <div class="space-y-2.5">
+                <div class="flex items-center justify-between border-b-2 border-brandBlue-900/15 pb-1.5">
+                  <h3 class="font-display font-extrabold text-base text-brandBlue-900 flex items-center gap-2">
+                    <span class="w-2.5 h-2.5 rounded-full bg-brandRed-600"></span>
+                    <span>${cat}</span>
+                  </h3>
+                  <span class="text-[11px] font-semibold text-brandBlue-800">${itemsInCat.length} ítems</span>
+                </div>
+                <div class="grid grid-cols-1 gap-3">
+                  ${itemsInCat.map(createDishCardHTML).join('')}
+                </div>
+              </div>
+            `;
+          })
+          .join('');
+      } else {
+        container.innerHTML = `
+          <div class="grid grid-cols-1 gap-3">
+            ${filtered.map(createDishCardHTML).join('')}
+          </div>
+        `;
+      }
+    }
+
+    /**
+     * Selecciona una categoría
+     */
+    function selectCategory(cat) {
+      state.selectedCategory = cat;
+      renderCategoryTabs();
+      renderMenu();
+    }
+
+    /**
+     * Maneja búsqueda instantánea
+     */
+    function handleSearch(val) {
+      state.searchQuery = val;
+      const clearBtn = document.getElementById('clear-search-btn');
+      if (val.trim().length > 0) {
+        clearBtn.classList.remove('hidden');
+      } else {
+        clearBtn.classList.add('hidden');
+      }
+      renderMenu();
+    }
+
+    /**
+     * Limpia el campo de búsqueda
+     */
+    function clearSearch() {
+      const input = document.getElementById('search-input');
+      input.value = '';
+      handleSearch('');
+      input.focus();
+    }
+
+    /**
+     * Restablece categoría y búsqueda
+     */
+    function resetFilters() {
+      state.selectedCategory = 'Todos';
+      clearSearch();
+      renderCategoryTabs();
+      renderMenu();
+    }
+
+    /**
+     * Agrega 1 unidad al carrito
+     */
+    function addItem(id) {
+      state.cart[id] = (state.cart[id] || 0) + 1;
+      syncUI();
+      const item = MENU_ITEMS.find(i => i.id === id);
+      if (item) showToast(`+1 ${item.name}`);
+    }
+
+    /**
+     * Resta 1 unidad o elimina si llega a 0
+     */
+    function removeItem(id) {
+      if (!state.cart[id]) return;
+      state.cart[id] -= 1;
+      if (state.cart[id] <= 0) {
+        delete state.cart[id];
+      }
+      syncUI();
+    }
+
+    /**
+     * Elimina por completo un ítem del carrito
+     */
+    function deleteItemCompletely(id) {
+      delete state.cart[id];
+      syncUI();
+    }
+
+    /**
+     * Vacía todo el carrito
+     */
+    function clearCart() {
+      state.cart = {};
+      syncUI();
+      closeCheckoutModal();
+      showToast('Pedido vaciado');
+    }
+
+    /**
+     * Calcula resumen de ítems y subtotal
+     */
+    function getCartSummary() {
+      let totalCount = 0;
+      let subtotal = 0;
+      const items = [];
+
+      for (const [id, qty] of Object.entries(state.cart)) {
+        const product = MENU_ITEMS.find(p => p.id === id);
+        if (product && qty > 0) {
+          const lineTotal = product.price * qty;
+          totalCount += qty;
+          subtotal += lineTotal;
+          items.push({ ...product, qty, lineTotal });
+        }
+      }
+
+      return { items, totalCount, subtotal };
+    }
+
+    /**
+     * Sincroniza menú, barra flotante inferior y cajón de resumen
+     */
+    function syncUI() {
+      renderMenu();
+
+      const { items, totalCount, subtotal } = getCartSummary();
+      const floatingBar = document.getElementById('floating-cart-bar');
+
+      document.getElementById('top-cart-badge').textContent = totalCount;
+      document.getElementById('floating-count-badge').textContent = totalCount;
+      document.getElementById('floating-subtotal').textContent = formatCurrency(subtotal);
+      document.getElementById('checkout-total-amount').textContent = formatCurrency(subtotal);
+
+      if (totalCount > 0) {
+        floatingBar.classList.remove('translate-y-full', 'opacity-0');
+      } else {
+        floatingBar.classList.add('translate-y-full', 'opacity-0');
+      }
+
+      renderCheckoutItems(items);
+      updateMessagePreview();
+    }
+
+    /**
+     * Renderiza la lista editable dentro del cajón de pedido
+     */
+    function renderCheckoutItems(items) {
+      const listEl = document.getElementById('checkout-items-list');
+
+      if (items.length === 0) {
+        listEl.innerHTML = `
+          <div class="text-center py-6 bg-white rounded-2xl border border-slate-200 text-xs text-slate-500">
+            Aún no has agregado platos a tu pedido.
+          </div>
+        `;
+        return;
+      }
+
+      listEl.innerHTML = items.map(item => `
+        <div class="bg-white rounded-2xl border border-slate-200 p-3 flex items-center justify-between gap-2.5">
+          <div class="min-w-0 flex-1">
+            <p class="font-display font-bold text-xs sm:text-sm text-brandBlue-900 truncate">${item.name}</p>
+            <p class="text-[11px] text-slate-500">
+              ${formatCurrency(item.price)} c/u · Subtotal: <strong class="text-brandRed-600">${formatCurrency(item.lineTotal)}</strong>
+            </p>
+          </div>
+
+          <div class="flex items-center gap-1.5 shrink-0">
+            <div class="inline-flex items-center gap-1 bg-brandBlue-50 rounded-xl p-1">
+              <button
+                type="button"
+                onclick="removeItem('${item.id}')"
+                aria-label="Restar"
+                class="w-7 h-7 rounded-lg bg-white text-brandBlue-900 font-bold text-sm flex items-center justify-center shadow-2xs cursor-pointer"
+              >
+                −
+              </button>
+              <span class="w-5 text-center font-bold text-xs text-brandBlue-900">${item.qty}</span>
+              <button
+                type="button"
+                onclick="addItem('${item.id}')"
+                aria-label="Sumar"
+                class="w-7 h-7 rounded-lg bg-brandRed-600 text-white font-bold text-sm flex items-center justify-center shadow-2xs cursor-pointer"
+              >
+                +
+              </button>
+            </div>
+
+            <button
+              type="button"
+              onclick="deleteItemCompletely('${item.id}')"
+              aria-label="Eliminar plato"
+              title="Eliminar plato"
+              class="w-7 h-7 rounded-lg text-slate-400 hover:text-brandRed-600 hover:bg-brandRed-50 flex items-center justify-center transition cursor-pointer"
+            >
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 6h18M8 6V4h8v2m1 0v14a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V6h10Z" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    /**
+     * Cambia modalidad entre Retiro en local y Envío a domicilio
+     */
+    function setDeliveryMode(mode) {
+      state.deliveryMode = mode;
+      const btnPickup = document.getElementById('btn-mode-pickup');
+      const btnDelivery = document.getElementById('btn-mode-delivery');
+      const deliveryFields = document.getElementById('delivery-fields');
+
+      if (mode === 'pickup') {
+        btnPickup.className = 'p-3 rounded-xl border-2 text-left transition cursor-pointer border-brandBlue-900 bg-brandBlue-900 text-white';
+        btnDelivery.className = 'p-3 rounded-xl border-2 text-left transition cursor-pointer border-slate-200 bg-white text-slate-700 hover:border-brandBlue-900/40';
+        deliveryFields.classList.add('hidden');
+      } else {
+        btnDelivery.className = 'p-3 rounded-xl border-2 text-left transition cursor-pointer border-brandBlue-900 bg-brandBlue-900 text-white';
+        btnPickup.className = 'p-3 rounded-xl border-2 text-left transition cursor-pointer border-slate-200 bg-white text-slate-700 hover:border-brandBlue-900/40';
+        deliveryFields.classList.remove('hidden');
+      }
+
+      updateMessagePreview();
+    }
+
+    /**
+     * Genera el mensaje formateado para WhatsApp
+     */
+    function buildWhatsAppMessage() {
+      const { items, subtotal } = getCartSummary();
+      const name = document.getElementById('customer-name').value.trim();
+      const address = document.getElementById('customer-address').value.trim();
+      const notes = document.getElementById('order-notes').value.trim();
+      const paymentEl = document.querySelector('input[name="payment_method"]:checked');
+      const paymentMethod = paymentEl ? paymentEl.value : 'Efectivo';
+
+      const lines = [
+        `¡Hola *${RESTAURANT_CONFIG.name}*! 🦐🍋 Quisiera realizar el siguiente pedido:`,
+        ``,
+        `*DETALLE DEL PEDIDO:*`
+      ];
+
+      items.forEach(item => {
+        lines.push(`• ${item.qty}x ${item.name} — ${formatCurrency(item.lineTotal)}`);
+      });
+
+      lines.push(``);
+      lines.push(`*Subtotal de platos:* ${formatCurrency(subtotal)}`);
+
+      if (name) {
+        lines.push(`*Cliente:* ${name}`);
+      }
+
+      if (state.deliveryMode === 'pickup') {
+        lines.push(`*Modalidad:* Retiro en local (Av. Víctor Hugo y Tres Carabelas)`);
+      } else {
+        lines.push(`*Modalidad:* Envío a domicilio en Ambato 🛵`);
+        lines.push(`*Sector / Dirección:* ${address || 'Por confirmar ubicación'}`);
+        lines.push(`_(Costo de envío a confirmar según zona)_`);
+      }
+
+      lines.push(`*Método de pago:* ${paymentMethod}`);
+
+      if (notes) {
+        lines.push(`*Notas adicionales:* ${notes}`);
+      }
+
+      return lines.join('\n');
+    }
+
+    /**
+     * Actualiza la vista previa en vivo dentro del cajón
+     */
+    function updateMessagePreview() {
+      const previewEl = document.getElementById('whatsapp-preview-text');
+      if (previewEl) {
+        previewEl.textContent = buildWhatsAppMessage();
+      }
+    }
+
+    /**
+     * Abre el cajón de resumen
+     */
+    function openCheckoutModal() {
+      const { totalCount } = getCartSummary();
+      if (totalCount === 0) {
+        showToast('Agrega al menos un plato a tu pedido');
+        return;
+      }
+      document.getElementById('checkout-modal').classList.remove('hidden');
+      document.body.classList.add('overflow-hidden');
+      updateMessagePreview();
+    }
+
+    /**
+     * Cierra el cajón de resumen
+     */
+    function closeCheckoutModal() {
+      document.getElementById('checkout-modal').classList.add('hidden');
+      document.body.classList.remove('overflow-hidden');
+    }
+
+    /**
+     * Abre WhatsApp con el mensaje prellenado directo al número +593 99 423 3679
+     */
+    function sendOrderToWhatsApp() {
+      const { totalCount } = getCartSummary();
+      if (totalCount === 0) {
+        showToast('Tu pedido está vacío');
+        return;
+      }
+
+      const message = buildWhatsAppMessage();
+      const url = `https://wa.me/${RESTAURANT_CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`;
+      window.open(url, '_blank', 'noopener,noreferrer');
+    }
+
+    /**
+     * Copia el texto del pedido al portapapeles
+     */
+    function copyMessageToClipboard() {
+      const text = buildWhatsAppMessage();
+      const tempArea = document.createElement('textarea');
+      tempArea.value = text;
+      tempArea.style.position = 'fixed';
+      tempArea.style.opacity = '0';
+      document.body.appendChild(tempArea);
+      tempArea.select();
+      try {
+        document.execCommand('copy');
+        showToast('Pedido copiado al portapapeles');
+      } catch (err) {
+        showToast('No se pudo copiar');
+      }
+      document.body.removeChild(tempArea);
+    }
+
+    /**
+     * Muestra notificación flotante
+     */
+    let toastTimer;
+    function showToast(msg) {
+      const toast = document.getElementById('toast-notification');
+      toast.textContent = msg;
+      toast.classList.remove('opacity-0', '-translate-y-2');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('opacity-0', '-translate-y-2');
+      }, 2000);
+    }
+
+    // Arranque inicial
+    document.addEventListener('DOMContentLoaded', () => {
+      updateStoreStatus();
+      setInterval(updateStoreStatus, 60000);
+      renderCategoryTabs();
+      syncUI();
+    });
+  </script>
+</body>
+</html>
