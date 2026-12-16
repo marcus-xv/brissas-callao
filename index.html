@@ -180,7 +180,7 @@
     <main class="px-4 pt-4 pb-8 space-y-5 bg-white">
 
       <!-- TARJETA DESTACADA / RECOMENDADOS DE LA CASA -->
-      <section aria-labelledby="recommended-heading" class="space-y-2.5">
+     <section id="recomendados-section" aria-labelledby="recommended-heading" class="space-y-2.5">
         <div class="flex items-center justify-between">
           <h2 id="recommended-heading" class="font-display font-extrabold text-sm uppercase tracking-wider text-brandBlue-900 flex items-center gap-1.5">
             <span class="text-brandRed-600">★</span> Recomendados de la Casa
@@ -992,12 +992,17 @@
     /**
      * Renderiza el menú agrupado por categorías (en "Todos") o filtrado
      */
-    function renderMenu() {
+    function renderMenu(){
       const container = document.getElementById('menu-container');
       const emptyState = document.getElementById('empty-state');
       const titleEl = document.getElementById('active-category-title');
       const subtitleEl = document.getElementById('results-subtitle');
       const query = state.searchQuery.trim().toLowerCase();
+      const seccionRecomendados = document.getElementById('recomendados-section');
+if (seccionRecomendados) {
+  const esTodos = state.selectedCategory === 'Todos' && !query;
+  seccionRecomendados.classList.toggle('hidden', !esTodos);
+}
 
       const filtered = MENU_ITEMS.filter(item => {
         const matchesCat = state.selectedCategory === 'Todos' || item.category === state.selectedCategory;
