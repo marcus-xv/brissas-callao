@@ -1168,8 +1168,8 @@ if (seccionRecomendados) {
         textoPlato.includes('sopa') ||
         textoPlato.includes('chup') ||
         textoPlato.includes('parihuela');
-
-      if (cobraTarrina) {
+const esBebida = /cusqueña 650ml|cristal|pilsen 650ml|cerveza en lata|gaseosa personal|gaseosa 1\.35|agua/i.test(textoPlato);
+      if (cobraTarrina && !esBebida) {
         tarrinasCount += (esDobleTarrina ? 2 : 1) * qty;
       }
 
